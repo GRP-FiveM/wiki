@@ -30,7 +30,7 @@ Das Los Santos Police Department (LSPD) ist der Hüter der Ordnung und Sicherhei
 
 #### LSPD Dienstvorschriften
 
-{% embed url="https://docs.google.com/document/d/1C7E_WLTT_hIIPoYw5aHwC_UvHKrp5_Z5dWKW3ebWPFc" %}
+[LSPD Dienstvorschriften öffnen](https://docs.google.com/document/d/1C7E_WLTT_hIIPoYw5aHwC_UvHKrp5_Z5dWKW3ebWPFc)
 
 ### Logos/Bilder <a href="#4-toc-title" id="4-toc-title"></a>
 
