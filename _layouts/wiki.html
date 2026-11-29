@@ -58,16 +58,20 @@
 
     <main id="wiki-content">
       {% if page.url == '/' or page.url == '/index.html' %}
-        <div class="welcome">
-          <h1>Riva Wiki</h1>
-          <p>Regelwerk, Spielmechaniken und Hilfe für dein Roleplay auf Riva.</p>
-          <a class="button" href="{{ '/SUMMARY.html' | relative_url }}">Wiki durchsuchen <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="quick-links">
-          <a href="{{ '/regeln/regelwerk/' | relative_url }}"><strong>Regelwerk</strong><span>Allgemeine Regeln, Roleplay und Fraktionen</span></a>
-          <a href="{{ '/was-ist/was-ist-rp.html' | relative_url }}"><strong>Roleplay-Einstieg</strong><span>Die wichtigsten Begriffe für den Start</span></a>
-          <a href="{{ '/guides/support.html' | relative_url }}"><strong>Hilfe &amp; Support</strong><span>Support erreichen und Tickets erstellen</span></a>
-        </div>
+        <section class="welcome">
+          <div>
+            <h1>Riva<br>Roleplay <span>Wiki</span></h1>
+            <p>Die Regeln und Guides für dein Spiel auf Riva.</p>
+            <a class="button" href="{{ '/SUMMARY.html' | relative_url }}">Alle Themen ansehen <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+        <nav class="quick-links" aria-label="Schnelleinstieg">
+          <a href="{{ '/regeln/regelwerk/' | relative_url }}"><strong>Regelwerk</strong><span>Allgemeine Regeln, Roleplay und Fraktionen</span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+          <a href="{{ '/was-ist/was-ist-rp.html' | relative_url }}"><strong>Roleplay-Einstieg</strong><span>Die wichtigsten Begriffe für den Start</span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+          <a href="{{ '/guides/support.html' | relative_url }}"><strong>Hilfe &amp; Support</strong><span>Support erreichen und Tickets erstellen</span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+        </nav>
+      {% elsif page.url == '/SUMMARY.html' %}
+        <article class="wiki-directory">{{ content }}</article>
       {% else %}
         <article class="wiki-article">{{ content }}</article>
       {% endif %}

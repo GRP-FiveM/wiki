@@ -78,19 +78,55 @@ a:hover { text-decoration-thickness: .13em; }
 
 .welcome, .wiki-article { border-radius: 1rem; box-shadow: var(--shadow); }
 .welcome {
-  padding: clamp(1.5rem, 5vw, 4rem);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: end;
+  min-height: clamp(21rem, 36vw, 29rem);
+  padding: clamp(1.5rem, 5vw, 3.75rem);
   color: #fff;
-  background: radial-gradient(ellipse at top right, #7296ff48, transparent 65%), linear-gradient(120deg, var(--hero-start), var(--hero-end));
+  background: radial-gradient(ellipse at 95% 0%, #5978e88c, transparent 65%), linear-gradient(125deg, var(--hero-start), var(--hero-end));
 }
-.welcome h1 { margin: 0; font-size: clamp(2.55rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -.06em; }
-.welcome p { max-width: 38rem; margin: 1rem 0 1.5rem; color: #e9efff; font-size: clamp(1rem, 2vw, 1.2rem); }
+.welcome::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: linear-gradient(#afc3ff26 1px, transparent 1px), linear-gradient(90deg, #afc3ff26 1px, transparent 1px);
+  background-size: 2.15rem 2.15rem;
+  mask-image: linear-gradient(110deg, transparent 38%, #000 100%);
+}
+.welcome h1 { margin: 0; font-size: clamp(2.65rem, 6.7vw, 6.2rem); line-height: .98; letter-spacing: -.075em; }
+.welcome h1 span { color: #bbcbff; }
+.welcome p { margin: 1rem 0 1.55rem; color: #e9efff; font-size: clamp(1rem, 2vw, 1.15rem); }
 .welcome .button { display: inline-flex; align-items: center; gap: .6rem; padding: .6rem .95rem; border-radius: .55rem; background: #fff; color: #213879; font-weight: 700; text-decoration: none; }
 .welcome .button:hover { background: #e9efff; }
 .welcome .button:focus-visible { outline-color: #fff; }
-.quick-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .85rem; margin-top: 1rem; }
-.quick-links a { display: grid; align-content: start; gap: .3rem; padding: 1rem 1.15rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--surface); color: var(--text); text-decoration: none; }
-.quick-links a:hover { border-color: var(--accent); background: var(--accent-soft); }
+.quick-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1rem; border: 1px solid var(--border); border-radius: .85rem; background: var(--surface); box-shadow: var(--shadow); }
+.quick-links a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; gap: .2rem .45rem; padding: clamp(.8rem, 2vw, 1.3rem); color: var(--text); text-decoration: none; border-radius: .65rem; }
+.quick-links a + a { border-inline-start: 1px solid var(--border); }
+.quick-links a:hover { background: var(--accent-soft); }
 .quick-links span { color: var(--muted); font-size: .9rem; }
+.quick-links a > span:nth-child(2) { grid-column: 1; }
+.quick-links .quick-arrow { grid-area: 1 / 2; color: var(--accent); }
+
+.wiki-directory h1 { margin: 0; font-size: clamp(2.1rem, 5vw, 4.25rem); line-height: 1.1; letter-spacing: -.065em; overflow-wrap: anywhere; }
+.wiki-directory > p { margin: .65rem 0 1.5rem; }
+.directory-home { font-size: .925rem; font-weight: 650; }
+.directory-sections { columns: 2 16rem; column-gap: 1rem; }
+.directory-card { break-inside: avoid; margin: 0 0 1rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: .85rem; background: var(--surface); box-shadow: var(--shadow); }
+.directory-card h2 { margin: 0 0 .55rem; padding-bottom: .5rem; border-bottom: 1px solid var(--border); font-size: 1.2rem; letter-spacing: -.025em; }
+.directory-card ul { margin: 0; padding: 0; list-style: none; }
+.directory-card ul ul { margin-left: .65rem; padding-left: .55rem; border-left: 1px solid var(--border); }
+.directory-card li { padding: 0 .4rem; color: var(--muted); font-size: .925rem; line-height: 1.6; }
+.directory-card li a { display: block; margin: 0 -.4rem; padding: .27rem .4rem; border-radius: .35rem; color: var(--text); font-weight: 550; text-decoration: none; }
+.directory-card li a:hover { background: var(--accent-soft); color: var(--accent); }
+
+@media (max-width: 900px) {
+  .quick-links { grid-template-columns: 1fr; }
+  .quick-links a + a { border-inline-start: 0; border-top: 1px solid var(--border); }
+}
 
 .wiki-article { padding: clamp(1rem, 4vw, 3rem); border: 1px solid var(--border); background: var(--surface); overflow-wrap: anywhere; }
 .wiki-article h1, .wiki-article h2, .wiki-article h3, .wiki-article h4 { line-height: 1.25; letter-spacing: -.02em; }

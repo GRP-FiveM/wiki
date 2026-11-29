@@ -1,6 +1,10 @@
-# Table of contents
+# Inhaltsverzeichnis
 
-* [Willkommen](README.md)
+[Zur Startseite](README.md){:.directory-home}
+
+<div class="directory-sections" markdown="1">
+
+<section class="directory-card" markdown="1">
 
 ## Regeln
 
@@ -10,8 +14,12 @@
   * [👬 §3 Fraktionen](regeln/regelwerk/3-fraktionen.md)
   * [🎤 §4 Discord](regeln/regelwerk/4-discord.md)
   * [🔒 §5 Datenschutz](regeln/regelwerk/5-datenschutz.md)
-  
-## Erklärung
+
+</section>
+
+<section class="directory-card" markdown="1">
+
+## Erklärungen
 
 * [🏬 Autohaus](erklaerung/Autohaus.md)
 * 🔧 Mechaniker (Artikel nicht verfügbar)
@@ -31,7 +39,11 @@
 * [🚛 Truckerjob](erklaerung/trucker.md)
 * [🏬 Werkbank](erklaerung/werkbank.md)
 
-## WAS IST
+</section>
+
+<section class="directory-card" markdown="1">
+
+## RP-Begriffe
 
 * [🎮 Was ist RP](was-ist/was-ist-rp.md)
 * [⛈ Was ist FailRP](was-ist/was-ist-failrp.md)
@@ -46,10 +58,19 @@
 * [🥲 Was ist OOC-MAD](was-ist/was-ist-ooc-mad.md)
 
 
+</section>
+
+<section class="directory-card" markdown="1">
+
 ## Fraktionen
+
 * [🏥 LSMD](fraktionen/lsmd.md)
 * [👮 LSPD](fraktionen/lspd.md)
 
+
+</section>
+
+<section class="directory-card" markdown="1">
 
 ## Guides
 
@@ -61,6 +82,14 @@
 * [🗣 Support](guides/support.md)
 * [🎫 Ticket erstellen](guides/ticket-erstellen.md)
 
+</section>
+
+<section class="directory-card" markdown="1">
+
 ## Team
 
 * [📈 Team Befehle](team/commands.md)
+
+</section>
+
+</div>
