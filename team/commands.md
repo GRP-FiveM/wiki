@@ -9,7 +9,7 @@ Diese Befehle gehen auch ohne `/` im Chat und im `F8` sind die Befehle auch mög
 * `/heal [ID]` Spieler Verarzten.
 * `/heal all` Alle Spieler Verarzten.
 * `/goto [ID]` Zum Spieler teleportieren.
-* `/bring [ID}` Spieler zu einem teleportieren.
+* `/bring [ID]` Spieler zu einem teleportieren.
 * `/dv [range]` Fahrzeuge verschwinden lassen.
 * `/kill [ID]` Töten vom Spieler.
 
@@ -113,6 +113,4 @@ Diese seht auch nur Ihr als Person.
 
 **ID:`License, Discord ID, InGame ID`**
 
-{% hint style="info" %}
-**Achtung:** Das Ausnutzen jeglicher Rechte wird mit einem direktem Team kick bestraft.
-{% endhint %}
+> **Achtung:** Das Ausnutzen jeglicher Rechte wird mit einem direktem Team kick bestraft.

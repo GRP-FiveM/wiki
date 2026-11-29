@@ -32,7 +32,7 @@ Nachdem du dies gemacht hast, kommt ein Chat wo dann ein Administrator oder ein 
 
 <figure><img src="../.gitbook/assets/im-spiel-ticket/Support Ticket3.png" alt=""><figcaption></figcaption></figure>
 
-Der Administrator oder Supporter kann bei Bedarf auch andere Spieler dem Ticket hinzufügen.</p>
+Der Administrator oder Supporter kann bei Bedarf auch andere Spieler dem Ticket hinzufügen.
 
 ### Hinweis <a href="#2-toc-title" id="2-toc-title"></a>
 

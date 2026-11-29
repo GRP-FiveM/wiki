@@ -14,11 +14,11 @@
 ## Erklärung
 
 * [🏬 Autohaus](erklaerung/Autohaus.md)
-* [🔧 Mechaniker](erklaerung/Mechaniker.md)
-* [🚗 Fahrzeuge](erklaerung/Fahrzeuge.md)
+* 🔧 Mechaniker (Artikel nicht verfügbar)
+* 🚗 Fahrzeuge (Artikel nicht verfügbar)
 * [🚗 Fahrzeugproduktion](erklaerung/fahrzeugproduktion.md)
 * [👬 Farming](erklaerung/farming.md)
-* [👕 Fraktionsoutfits](erklaerung/fraktionsoutfits.md)
+* 👕 Fraktionsoutfits (Artikel nicht verfügbar)
 * [🔫 Gambohalle](erklaerung/gambohalle.md)
 * [💵 Geld Arten](erklaerung/geld-arten.md)
 * [🌇 Grafikmodifikationen](erklaerung/grafikmodifikationen.md)
