@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <script>
+    try {
+      const theme = localStorage.getItem('riva-wiki-theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/wiki.css' | relative_url }}">
+  <script defer src="{{ '/assets/wiki.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#wiki-content">Zum Inhalt</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><span aria-hidden="true">R</span> Riva Wiki</a>
+      <label class="theme-switch" hidden>
+        Farbschema
+        <select id="wiki-theme">
+          <option value="system">System</option>
+          <option value="dark">Dunkel</option>
+          <option value="light">Hell</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="wiki-frame">
+    <aside class="sidebar">
+      <nav aria-label="Wiki-Navigation">
+        <a class="overview" href="{{ '/SUMMARY.html' | relative_url }}"{% if page.url == '/SUMMARY.html' %} aria-current="page"{% endif %}>Inhaltsverzeichnis</a>
+        {% assign groups = 'regeln|erklaerung|was-ist|fraktionen|guides|team' | split: '|' %}
+        {% assign labels = 'Regelwerk|Erklärungen|RP-Begriffe|Fraktionen|Guides|Team' | split: '|' %}
+        {% assign pages_by_path = site.pages | sort: 'path' %}
+        {% assign active_group = page.url | split: '/' | slice: 1 | first %}
+        {% for group in groups %}
+          {% assign prefix = group | append: '/' %}
+          {% assign prefix_length = prefix | size %}
+          <details{% if active_group == group %} open{% endif %}>
+            <summary>{{ labels[forloop.index0] }}</summary>
+            <ul>
+              {% for article in pages_by_path %}
+                {% assign article_prefix = article.path | slice: 0, prefix_length %}
+                {% if article_prefix == prefix %}
+                  {% assign fallback = article.path | split: '/' | last | remove: '.md' | replace: '-', ' ' | capitalize %}
+                  <li><a href="{{ article.url | relative_url }}"{% if article.url == page.url %} aria-current="page"{% endif %}>{{ article.title | default: fallback | escape }}</a></li>
+                {% endif %}
+              {% endfor %}
+            </ul>
+          </details>
+        {% endfor %}
+      </nav>
+    </aside>
+
+    <main id="wiki-content">
+      {% if page.url == '/' or page.url == '/index.html' %}
+        <div class="welcome">
+          <h1>Riva Wiki</h1>
+          <p>Regelwerk, Spielmechaniken und Hilfe für dein Roleplay auf Riva.</p>
+          <a class="button" href="{{ '/SUMMARY.html' | relative_url }}">Wiki durchsuchen <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="quick-links">
+          <a href="{{ '/regeln/regelwerk/' | relative_url }}"><strong>Regelwerk</strong><span>Allgemeine Regeln, Roleplay und Fraktionen</span></a>
+          <a href="{{ '/was-ist/was-ist-rp.html' | relative_url }}"><strong>Roleplay-Einstieg</strong><span>Die wichtigsten Begriffe für den Start</span></a>
+          <a href="{{ '/guides/support.html' | relative_url }}"><strong>Hilfe &amp; Support</strong><span>Support erreichen und Tickets erstellen</span></a>
+        </div>
+      {% else %}
+        <article class="wiki-article">{{ content }}</article>
+      {% endif %}
+    </main>
+  </div>
+</body>
+</html>

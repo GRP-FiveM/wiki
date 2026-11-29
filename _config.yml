@@ -1,2 +1,12 @@
 include:
   - .gitbook
+
+title: Riva Wiki
+lang: de
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: wiki
