@@ -12,6 +12,6 @@ themeControl.addEventListener('change', () => {
     themeRoot.dataset.theme = theme;
   }
   try {
-    localStorage.setItem('riva-wiki-theme', theme);
+    localStorage.setItem('GRP-wiki-theme', theme);
   } catch (_) {}
 });

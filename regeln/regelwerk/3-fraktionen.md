@@ -39,7 +39,7 @@
 3. Maximal 3 Motorräder dürfen gleichzeitig bei einer Fraktionsaktion eingesetzt werden.
 4. Maximal 1 Helikopter pro illegaler Fraktion.
 5. Das PD darf maximal 2 Helikopter gleichzeitig nutzen.
-6. In privaten Fahrzeugen ist Selbstverteidigung bei einem unerwarteten Angriff erlaubt.
+6. In pGRPten Fahrzeugen ist Selbstverteidigung bei einem unerwarteten Angriff erlaubt.
 7. Geplante Verstärkung bei Fraktionskämpfen muss mit erkennbaren Fraktionsfahrzeugen erfolgen.
 
 ## §6.4 Bündnisse

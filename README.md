@@ -1,4 +1,4 @@
 # wiki
-Riva Regelwerk
+GRP Regelwerk
 
 [Zum Inhaltsverzeichnis](SUMMARY.md)

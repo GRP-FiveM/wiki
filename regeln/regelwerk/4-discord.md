@@ -5,7 +5,7 @@
 1. Ein respektvoller Umgang ist Pflicht.
 2. Beleidigungen, Rassismus und Diskriminierung sind verboten.
 3. Spam und unerlaubte Werbung sind verboten.
-4. Fremdserverwerbung, auch per Privatnachricht an Servermitglieder, ist verboten.
+4. Fremdserverwerbung, auch per PGRPtnachricht an Servermitglieder, ist verboten.
 5. Links dürfen nur in freigegebenen Kanälen gepostet werden.
 6. Absichtliche Störgeräusche, unerlaubte Soundboards und störendes Channel-Hopping sind verboten.
 7. Supportgespräche dürfen nicht ohne Zustimmung aufgenommen oder veröffentlicht werden.
@@ -28,11 +28,11 @@
 2. Das Serverteam darf technische Logs und zulässige Anti-Cheat-Meldungen überprüfen.
 3. Bei einem konkreten Cheatverdacht kann das Serverteam eine PC-Kontrolle anfragen.
 4. Eine PC-Kontrolle darf nur mit ausdrücklicher und informierter Zustimmung durchgeführt werden.
-5. Spieler dürfen nicht gezwungen werden, private Dateien oder persönliche Informationen offenzulegen.
+5. Spieler dürfen nicht gezwungen werden, pGRPte Dateien oder persönliche Informationen offenzulegen.
 6. **Wer einer zur Klärung eines konkreten Verdachts angeforderten PC-Kontrolle ausweicht, sie verweigert oder bewusst abbricht, muss damit rechnen, vom weiteren Spielbetrieb auf GRP ausgeschlossen zu werden.**
 7. Die Verweigerung gilt nicht automatisch als Beweis für Cheating. Das Serverteam entscheidet über einen möglichen Ausschluss anhand des Sicherheitsverdachts und der vorhandenen Informationen.
 8. Das absichtliche Löschen oder Manipulieren relevanter Spieldaten zur Verschleierung von Cheats ist verboten.
-9. Private Daten dürfen nicht ohne geeignete Rechtsgrundlage eingesehen, gespeichert oder veröffentlicht werden.
+9. PGRPte Daten dürfen nicht ohne geeignete Rechtsgrundlage eingesehen, gespeichert oder veröffentlicht werden.
 
 ## §9.4 Datenschutz
 

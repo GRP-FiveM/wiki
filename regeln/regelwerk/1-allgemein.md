@@ -68,4 +68,4 @@ Jeder Spieler ist selbst dafür verantwortlich, sich über Änderungen zu inform
 - Police Department: `PD | Max Mustermann`
 - Medical Department: `MD | Max Mustermann`
 
-**Wichtig:** Gemeint ist der IC-Name deines Charakters, nicht dein privater Name im echten Leben.
+**Wichtig:** Gemeint ist der IC-Name deines Charakters, nicht dein pGRPter Name im echten Leben.

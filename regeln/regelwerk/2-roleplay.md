@@ -37,7 +37,7 @@ Unrealistische Forderungen und das Erzwingen technisch nicht vorgesehener Handlu
 
 ## §3.4 Meta-Gaming
 
-Informationen aus Discord, Livestreams, privaten Gesprächen oder anderen OOC-Quellen dürfen nicht IC verwendet werden.
+Informationen aus Discord, Livestreams, pGRPten Gesprächen oder anderen OOC-Quellen dürfen nicht IC verwendet werden.
 
 ## §3.5 RP-Flucht
 
