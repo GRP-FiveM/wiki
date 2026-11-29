@@ -1,0 +1,9 @@
+title: GRP Roleplay Wiki
+description: Offizielle Wiki von GRP Roleplay
+theme: jekyll-theme-primer
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      render_with_liquid: false
