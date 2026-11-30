@@ -86,6 +86,15 @@ Eine Fraktion kann durch die Fraktionsverwaltung aufgelöst werden, wenn sie sch
 8. Für Einsätze und Razzien des PD gelten weiterhin die Bestimmungen gemäß §8.2.
 9. Die Regelung darf nicht zur Umgehung der Fraktionskriegsregeln missbraucht werden.
 
+## §6.9 Lootdrops
+
+1. Zivile Lootdrops sind ausschließlich für Zivilisten vorgesehen.
+2. Mitgliedern illegaler Fraktionen und Banden ist die Teilnahme an zivilen Lootdrops verboten.
+3. Das Ablegen der Fraktionskleidung ändert nichts an der Fraktionszugehörigkeit.
+4. Das Unterstützen, Absichern oder Spotten für Zivilisten bei zivilen Lootdrops ist ebenfalls verboten.
+5. Fraktionslootdrops sind ausschließlich für offizielle illegale Fraktionen vorgesehen.
+6. Bündnisse zwischen Fraktionen zur gemeinsamen Einnahme eines Lootdrops sind verboten.
+7. Bei Lootdrops gelten die allgemeinen RP- und Schusscall-Regeln, sofern keine gesonderten Eventregeln bekannt gegeben werden.
 # §7 | Fraktionskriege und Kriegsverträge
 
 **Fraktionskriege werden auf GRP grundsätzlich im Roleplay ausgehandelt, durchgeführt und beendet.**
