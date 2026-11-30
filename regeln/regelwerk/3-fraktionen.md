@@ -74,6 +74,18 @@
 
 Eine Fraktion kann durch die Fraktionsverwaltung aufgelöst werden, wenn sie schwer oder wiederholt gegen Regeln verstößt oder dauerhaft die Mindestmitgliederzahl unterschreitet.
 
+## §6.8 Fraktionsanwesen und Schusscall
+
+1. Das bewusste und unbefugte Betreten eines feindlichen Fraktionsanwesens gilt als aggressive Handlung.
+2. Mit dem Betreten des Anwesens entsteht automatisch ein gegenseitiger Schusscall zwischen der angreifenden und der verteidigenden Fraktion.
+3. Ein zusätzlicher mündlicher Schusscall ist nicht erforderlich.
+4. Diese Regel gilt ausschließlich innerhalb der erkennbaren Grundstücksgrenzen des offiziell zugeordneten Fraktionsanwesens.
+5. Unbeteiligte Zivilisten, eingeladene Personen und Spieler, die das Grundstück versehentlich betreten, sind von dieser Regel ausgenommen.
+6. Das Schießen von außerhalb auf ein Fraktionsanwesen benötigt einen regulären Schusscall.
+7. Befindet sich eine Route auf dem Fraktionsanwesen, gelten weiterhin die Schusscall-Regeln gemäß §6.5.
+8. Für Einsätze und Razzien des PD gelten weiterhin die Bestimmungen gemäß §8.2.
+9. Die Regelung darf nicht zur Umgehung der Fraktionskriegsregeln missbraucht werden.
+
 # §7 | Fraktionskriege und Kriegsverträge
 
 **Fraktionskriege werden auf GRP grundsätzlich im Roleplay ausgehandelt, durchgeführt und beendet.**
