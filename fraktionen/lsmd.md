@@ -8,16 +8,16 @@
 
 | Rang | Gehalt |
 |---|---:|
-| Medic Chief | 10.000 $ |
-| Vize Chief | 9.750 $ |
-| Personalleiter | 9.500 $ |
-| Chefarzt | 9.250 $ |
-| Psychologe | 9.000 $ |
-| Facharzt | 8.750 $ |
-| Arzt | 8.500 $ |
-| Assistenzarzt | 8.000 $ |
-| Notfallsanitäter | 7.750 $ |
-| Azubi | 6.000 $ |
+| Medic Chief | 12.000 $ |
+| Vize Chief | 11.600 $ |
+| Personalleiter | 11.200 $ |
+| Chefarzt | 10.900 $ |
+| Psychologe | 10.600 $ |
+| Facharzt | 10.300 $ |
+| Arzt | 10.000 $ |
+| Assistenzarzt | 9.700 $ |
+| Notfallsanitäter | 9.4000 $ |
+| Azubi | 9.100 $ |
 
 ## Besonderheiten
 
