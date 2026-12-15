@@ -39,12 +39,11 @@
 ## §1.4 Serverneustart und technische Probleme
 
 1. GRP hat einen regulären Serverneustart pro Tag.
-2. Nach einem Crash musst du nach Möglichkeit innerhalb von 10 Minuten zurückkehren.
-3. Falls dies nicht möglich ist, informiere den Support.
-4. RP-Situationen dürfen nicht durch absichtliches Ausloggen beendet werden.
-5. Ein Serverneustart beendet laufende RP-Konflikte nicht automatisch.
-6. In den letzten 30 Minuten vor dem angekündigten Neustart dürfen keine neuen Geiselnahmen oder Großüberfälle gestartet werden.
-7. Gegenstände dürfen wichtige Wege oder Eingänge nicht grundlos blockieren.
+2. Nach einem Crash musst du, falls du eine laufende RP Situation hast, innerhalb von 10 min zurückkehren, falls dies nicht möglich ist, informiere den Support.
+3. RP-Situationen dürfen nicht durch absichtliches Ausloggen beendet werden.
+4. Ein Serverneustart beendet laufende RP-Konflikte nicht automatisch.
+5. In den letzten 30 Minuten vor dem angekündigten Neustart dürfen keine neuen Geiselnahmen oder Großüberfälle gestartet werden.
+6. Gegenstände dürfen wichtige Wege oder Eingänge nicht grundlos blockieren.
 
 ## §1.5 Regeländerungen
 
@@ -56,7 +55,7 @@ Jeder Spieler ist selbst dafür verantwortlich, sich über Änderungen zu inform
 
 1. Jeder Spieler ist verpflichtet, seinen FiveM-Anzeigenamen an seinen aktuellen IC-Charakter anzupassen.
 2. Der Name muss aus der Fraktionszugehörigkeit und dem vollständigen IC-Vor- und Nachnamen bestehen.
-3. Zivilisten müssen die Bezeichnung „Zivi“ verwenden.
+3. Zivilisten müssen die Bezeichnung „Zivi“ verwenden..
 4. Bei einem Fraktionswechsel oder einer Namensänderung muss der FiveM-Name entsprechend angepasst werden.
 5. Falsche Fraktionszugehörigkeiten, Fantasienamen und irreführende Bezeichnungen sind verboten.
 6. Spieler mit einem fehlenden oder nicht regelkonformen FiveM-Namen werden vom Server gekickt.
