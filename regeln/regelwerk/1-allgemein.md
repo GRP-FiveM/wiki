@@ -21,18 +21,15 @@
 4. Technische Probleme anderer Spieler dürfen nicht ausgenutzt werden.
 5. Manipulationen an Waffenwerten, Hitboxen und dem Schadenssystem sind verboten.
 
-## §1.3 Pure Mode und Custom-Modifikationen
+## §1.3 Custom-Modifikationen
 
-**GRP verwendet Pure Mode Stufe 1.**
-
-1. Modifikationen zur Umgehung von Pure Mode sind verboten.
-2. Eigene Crosshairs sind erlaubt.
-3. Custom-Gun-Sounds sind erlaubt, sofern sie mit Pure Mode funktionieren und keinen unfairen Vorteil bringen.
+1. Eigene Crosshairs sind erlaubt.
+3. Custom-Gun-Sounds sind erlaubt, sofern sie keinen unfairen Vorteil bringen.
 4. Kompatible Grafikmods, Shader und Farbfilter sind erlaubt, solange sie keine unfairen Vorteile verschaffen.
 5. NoProps, NoBushes, entfernte Hindernisse, manipulierte Texturen und vergleichbare Vorteile sind verboten.
 6. Manipulierte Trefferzonen, Waffenwerte, Fahrzeugeigenschaften oder Animationen sind verboten.
 7. Vom Server bereitgestellte Custom-Fahrzeuge, Kleidung, MLOs und Scripts dürfen verwendet werden.
-8. Das Umgehen von Pure Mode oder Anti-Cheat-Schutzmaßnahmen ist strengstens verboten.
+8. Das Umgehen von Anti-Cheat-Schutzmaßnahmen ist strengstens verboten.
 
 > **Wichtig:** Nur weil eine Modifikation technisch funktioniert, ist sie nicht automatisch erlaubt.
 
