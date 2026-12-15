@@ -65,3 +65,7 @@ Jeder Spieler ist selbst dafür verantwortlich, sich über Änderungen zu inform
 - Medical Department: `MD | Max Mustermann`
 
 **Wichtig:** Gemeint ist der IC-Name deines Charakters, nicht dein pGRPter Name im echten Leben.
+
+## §1.7 Lootdrop & Fraktionstransporter
+
+Bei einem Lootdrop oder einem Fraktionstransporter darf keine Situation entstehen und indem fall auch nichts abgezogen werden. Bei den beiden Aktivitäten entfällt ebenfalls die 3. Partei Regel.
