@@ -3,7 +3,7 @@
 ## §1.1 Verhalten
 
 1. Behandle andere Spieler respektvoll.
-2. Rassismus, Diskriminierung, Mobbing und schwere persönliche Beleidigungen sind verboten.
+2. Rassismus, Diskriminierung, Mobbing, sexuelle Handlungen oder ähnliche Sachen sind verboten und werden am Ende nach unserem ermessen und unserer Server Philosophie bestraft.
 3. Das Leben deines Charakters hat oberste Priorität.
 4. Ein funktionierendes Mikrofon ist Pflicht.
 5. Echtgeldhandel mit Spielgeld, Fahrzeugen oder Gegenständen ist verboten. Offizielle Serverangebote sind ausgenommen.
