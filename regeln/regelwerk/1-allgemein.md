@@ -68,4 +68,12 @@ Jeder Spieler ist selbst dafür verantwortlich, sich über Änderungen zu inform
 
 ## §1.7 Lootdrop & Fraktionstransporter
 
-Bei einem Lootdrop oder einem Fraktionstransporter darf keine Situation entstehen und indem fall auch nichts abgezogen werden. Bei den beiden Aktivitäten entfällt ebenfalls die 3. Partei Regel.
+1. Zivile Lootdrops sind ausschließlich für Zivilisten vorgesehen.
+2. Mitgliedern illegaler Fraktionen und Banden ist die Teilnahme an zivilen Lootdrops verboten.
+3. Das Ablegen der Fraktionskleidung ändert nichts an der Fraktionszugehörigkeit.
+4. Das Unterstützen, Absichern oder Spotten für Zivilisten bei zivilen Lootdrops ist ebenfalls verboten.
+5. Fraktionslootdrops sind ausschließlich für offizielle illegale Fraktionen vorgesehen.
+6. Bündnisse zwischen Fraktionen zur gemeinsamen Einnahme eines Lootdrops sind verboten.
+7. Bei Lootdrops gelten die allgemeinen RP- und Schusscall-Regeln, sofern keine gesonderten Eventregeln bekannt gegeben.
+8. Bei aktiven Lootdrops und Fraktionstransportern entfällt die 3. Partei Regel.
+9. Nach einem Lootdrop darf keine Situation entstehen.
